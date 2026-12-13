@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="form-container">
+    <h1>Job Application Form</h1>
+    <form action="process.php" method="POST" enctype="multipart/form-data">
+      <label for="full_name">Full Name</label>
+      <input type="text" id="full_name" name="full_name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="contact">Contact Number</label>
+      <input type="tel" id="contact" name="contact" placeholder="e.g. 0771234567" required>
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <label for="position">Position Applied For</label>
+      <select id="position" name="position" required>
+        <option value="">-- Select a position --</option>
+        <option value="Software Developer">Software Developer</option>
+        <option value="Web Designer">Web Designer</option>
+        <option value="Project Manager">Project Manager</option>
+      </select>
+
+      <label for="resume">Upload Resume (PDF)</label>
+      <input type="file" id="resume" name="resume" accept=".pdf,application/pdf" required>
+
+      <label for="cover_letter">Cover Letter</label>
+      <textarea id="cover_letter" name="cover_letter" rows="5" required></textarea>
+
+      <label for="linkedin">LinkedIn Profile</label>
+      <input type="url" id="linkedin" name="linkedin"
+        placeholder="https://www.linkedin.com/in/your-profile" required>
+
+      <label for="experience">Work Experience (Years)</label>
+      <input type="number" id="experience" name="experience" min="0" max="60" required>
+
+      <fieldset>
+        <legend>Skills</legend>
+        <div class="skills">
+          <label><input type="checkbox" name="skills[]" value="HTML"> HTML</label>
+          <label><input type="checkbox" name="skills[]" value="CSS"> CSS</label>
+          <label><input type="checkbox" name="skills[]" value="JavaScript"> JavaScript</label>
+          <label><input type="checkbox" name="skills[]" value="PHP"> PHP</label>
+          <label><input type="checkbox" name="skills[]" value="Java"> Java</label>
+        </div>
+      </fieldset>
+      <button type="submit">Apply</button>
+    </form>
+  </main>
+</body>
+</html>

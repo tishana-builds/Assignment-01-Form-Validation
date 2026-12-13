@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  color: #222;
+}
+
+.form-container {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 28px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.10);
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 27px;
+}
+
+form > label,
+fieldset legend {
+  display: block;
+  margin: 14px 0 7px;
+  font-weight: bold;
+}
+
+input:not([type="checkbox"]),
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font: inherit;
+  background: #fff;
+}
+
+input[type="file"] {
+  padding: 9px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+fieldset {
+  margin: 15px 0 20px;
+  padding: 0;
+  border: 0;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+
+.skills label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  border: 0;
+  border-radius: 6px;
+  background: #087cf0;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0668ca;
+}
+
+@media (max-width: 480px) {
+  .form-container {
+    padding: 20px;
+  }
+}
